@@ -1,0 +1,308 @@
+body{
+    color:#E8ECF2;
+    font-family: sans-serif;
+
+    display: flex;
+    flex-direction: column;
+    gap:25px;
+    align-items: center;
+    margin:0px;
+    box-sizing: border-box;
+    padding:20px;
+    text-align: center;
+
+    background-color: #10141C;
+}
+
+h2{
+    color: #C6A66B;
+    text-transform:uppercase;
+    margin:0px;
+    padding:0px;
+    margin-top:25px;
+    font-size: clamp(18px,3vw,32px);
+}
+
+#description{
+    color: #929DAD;
+}
+
+
+#mainBlock{
+    box-sizing: border-box;
+    padding:20px;
+    width:100%;
+    height:100%;
+    border:2px solid #343D4D;
+    border-radius: 5px;
+
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    gap:15px;
+
+    background-color: #1A202B;
+    background-image: url(./images/backgroundPatternCard.svg);
+    background-size: 70px;
+
+}
+
+.rightAnim{
+    animation:rightAnswerAnim 0.7s ease;
+    pointer-events: none;
+}
+
+@keyframes rightAnswerAnim{
+    0%{transform:scale(1); box-shadow: 0px 0px 0px #269b76;}
+    50%{transform:scale(1.05); box-shadow: 0px 0px 12px #269b76;}
+    100%{transform:scale(1); box-shadow: 0px 0px 0px #269b76;}
+}
+
+.wrongAnim{
+    pointer-events: none;
+    animation: wrongAnswerAnim 0.7s ease;
+    box-shadow: 0px 0px 12px #C6535D; 
+}
+
+@keyframes wrongAnswerAnim{
+    25%{transform:translateX(0px)}
+    50%{transform:translateX(-5px)}
+    75%{transform:translateX(5px)}
+    100%{transform:translate(0px)}
+}
+
+.cardMain{
+    position: absolute;
+    top:0px;
+    transition: top 0.3s ease, transform 0.3s ease, opacity 0.3s ease-out ;
+    z-index: 1;
+}
+
+.cardMain:hover{
+    top:-8px;
+    transform:scale(1.02);
+}
+
+.cardDeck{
+    position:relative;
+    width:200px;
+    height:225px;
+    margin-bottom: 30px;
+}
+
+.card2{
+    z-index:-1;
+    box-sizing: border-box;
+    padding:20px;
+    width:100%;
+    height:100%;
+    border-radius: 5px;
+    position: absolute;
+    left:0;
+    top:5px;
+    background-color: #343D4D;
+}
+
+#cardMiddle{
+    position:absolute;
+    box-sizing: border-box;
+    padding:20px;
+    width:100%;
+    height:100%;
+    border:2px solid #343D4D;
+    border-radius: 5px;
+
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    gap:15px;
+
+    background-color: #1A202B;
+    background-image: url(./images/backgroundPatternCard.svg);
+    background-size: 70px;
+
+    pointer-events: none;
+}
+
+.slideCard{
+    transform:translateX(50%);
+    opacity:0;
+    pointer-events: none;
+}
+
+.showCard{
+    opacity: 0;
+}
+
+#rightAnswerContainer{
+    box-sizing: border-box;
+    width:200px;
+    background-color: #1A202B;
+    border:2px solid #343D4D;
+    border-radius:5px;
+    padding:5px;
+    margin:0px;
+
+    background-color: #1A202B;
+    background-image: url(./images/backgroundPatternCard.svg);
+    background-size: 70px;
+
+    box-shadow: 0px 3px 0px rgba(0,0,0,0.5);
+}
+
+#rightClueContainer{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+#circle{
+    border:2px solid #343D4D;
+    width:20px;
+    height:20px;
+    border-radius: 50%;
+    color:#343D4D;
+
+    position: absolute;
+    right:-40px;
+    text-align: center;
+    line-height: 20px;
+}
+
+#circle:hover #clue{
+    opacity:1; 
+}
+
+#clue{
+    pointer-events:none;
+    width: 300px;
+    background-color: #252E3D;
+
+    position:absolute;
+    top:25px;
+    right:25px;
+    z-index:2;
+    border-radius:5px;
+    border:2px solid #46546A;
+
+    opacity: 0; 
+    transition: opacity 0.3s ease;
+    color:#46546A;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    padding:10px;
+}
+
+#servicesPlace{
+    width:150px;
+    height:150px;
+    box-sizing: border-box;
+    object-fit:cover;
+    border:2px solid white;
+    border-radius: 5px;
+}
+
+#servicesPlaceMiddle{
+    width:150px;
+    height:150px;
+    box-sizing: border-box;
+    object-fit:cover;
+    border:2px solid white;
+    border-radius: 5px;
+}
+
+#rightAnswer{
+    color:white;
+}
+
+#nameServices{
+    box-sizing: border-box;
+    color:white;
+}
+
+#buttonsContainer{
+    display: flex;
+    flex-direction: row;
+    gap:10px;
+}
+
+#buttonsContainer button{
+    width: 120px;
+    height:40px;
+
+    color:white;
+    border:0px;
+    border-radius:5px;
+    
+}
+
+#blockButton{
+    background-color:#C6535D;
+    transition:filter 0.3s ease;
+}
+
+#accessibleButton{
+    background-color: #269B75;
+    transition:filter 0.3s ease;
+}
+
+#blockButton:hover{
+    filter:brightness(0.7);
+}
+
+#accessibleButton:hover{
+    filter:brightness(0.7);
+}
+
+#playAgainButton{
+    background-color:#3978D5;
+    transition:filter 0.3s ease;
+    display: none;
+}
+
+#playAgainButton:hover{
+    filter:brightness(0.7);
+}
+
+#boostyButton{
+    background-color:#E99A45;
+    transition:filter 0.3s ease;
+    display: none;
+}
+
+#boostyButton:hover{
+    filter:brightness(0.7);
+}
+
+@media(max-width:430px){
+    .cardDeck{
+        width:160px;
+        height:180px;
+    }
+
+    #servicesPlace{
+        width:100px;
+        height:100px;
+    }
+
+    #servicesPlaceMiddle{
+        width:100px;
+        height:100px;
+    }
+
+    #rightAnswerContainer{
+        width:160px;
+    }
+    
+    #buttonsContainer button{
+        width: 100px;
+        height:40px;
+    }
+
+    #clue{
+        width:200px;
+    }
+}

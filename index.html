@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>services blocked in Russia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>Угадай заблокирован сервис в России или нет?</h2>
+    <div id="rightClueContainer">
+        <div id="rightAnswerContainer">
+            <div id="rightAnswer"></div>
+        </div>
+        <div id="circle">?
+            <div id="clue">
+                <div>Заблокированными считаются сервисы, доступ к которым полностью или частично ограничен, а также сервисы, работа которых замедлена</div>
+            </div>
+        </div>
+    </div>
+    <div class="cardDeck">
+        <div class="cardMain" id="mainBlock">
+            <img  src="" id="servicesPlace">
+            <div id="nameServices"></div>
+        </div>
+        <div id="cardMiddle">
+            <img  src="./images/telegram.svg" id="servicesPlaceMiddle">
+            <div id="serviceNameMiddle">telegram</div>
+        </div>
+    </div>
+    <div id="buttonsContainer">
+            <button id="blockButton">заблокирован</button>
+            <button id="accessibleButton">доступен</button>
+            <button id="playAgainButton">играть снова</button>
+            <button id="boostyButton">поддержать проект</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
