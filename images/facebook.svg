@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_Слой_1" data-name="Слой 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 300 300">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#_Безымянный_градиент_377);
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4 {
+        stroke-width: 0px;
+      }
+
+      .cls-2 {
+        fill: #0866ff;
+      }
+
+      .cls-3 {
+        fill: none;
+      }
+
+      .cls-4 {
+        fill: #fff;
+      }
+
+      .cls-5 {
+        clip-path: url(#clippath);
+      }
+    </style>
+    <linearGradient id="_Безымянный_градиент_377" data-name="Безымянный градиент 377" x1="0" y1="300" x2="300" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#0057a1"/>
+    </linearGradient>
+    <clipPath id="clippath">
+      <rect class="cls-3" x="59.05" y="59.05" width="181.89" height="181.89"/>
+    </clipPath>
+  </defs>
+  <rect class="cls-1" width="300" height="300"/>
+  <g id="g17">
+    <g id="g19">
+      <g class="cls-5">
+        <g id="g21">
+          <g id="g27">
+            <path id="path29" class="cls-2" d="m214.96,150c0-35.88-29.08-64.96-64.96-64.96s-64.96,29.08-64.96,64.96c0,30.47,20.97,56.03,49.27,63.05v-43.2h-13.4v-19.85h13.4v-8.55c0-22.11,10.01-32.36,31.71-32.36,4.12,0,11.22.81,14.12,1.61v18c-1.53-.16-4.2-.24-7.5-.24-10.65,0-14.77,4.03-14.77,14.53v7.02h21.22l-3.65,19.85h-17.57v44.63c32.16-3.88,57.09-31.27,57.09-64.49"/>
+          </g>
+          <g id="g31">
+            <path id="path33" class="cls-4" d="m175.44,169.85l3.65-19.85h-21.22v-7.02c0-10.49,4.12-14.52,14.77-14.52,3.31,0,5.97.08,7.5.24v-17.99c-2.91-.81-10.01-1.61-14.12-1.61-21.71,0-31.71,10.25-31.71,32.36v8.55h-13.4v19.85h13.4v43.2c5.03,1.25,10.28,1.91,15.69,1.91,2.66,0,5.29-.16,7.87-.48v-44.63h17.57Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

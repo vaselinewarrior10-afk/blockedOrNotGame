@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_Слой_1" data-name="Слой 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 300 300">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4 {
+        stroke-width: 0px;
+      }
+
+      .cls-2 {
+        fill: #0b4680;
+      }
+
+      .cls-2, .cls-4 {
+        fill-rule: evenodd;
+      }
+
+      .cls-3 {
+        fill: url(#_Безымянный_градиент_65);
+      }
+
+      .cls-4 {
+        fill: #1e8ece;
+      }
+    </style>
+    <linearGradient id="_Безымянный_градиент_65" data-name="Безымянный градиент 65" x1="0" y1="300" x2="300" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#295cad"/>
+    </linearGradient>
+  </defs>
+  <rect class="cls-3" width="300" height="300"/>
+  <g>
+    <rect class="cls-1" x="86.52" y="86.52" width="126.95" height="126.95" rx="10.97" ry="10.97"/>
+    <path class="cls-4" d="m171.63,120.64l-14.27-14.27h-14.73s-36.27,36.25-36.27,36.25v14.75l14.27,14.27,10.94-10.94-10.7-10.7,29.13-29.13,10.7,10.7,10.93-10.93Z"/>
+    <path class="cls-2" d="m150.08,135.3l14.75,14.75-14.78,14.78-14.75-14.75,14.78-14.78Z"/>
+    <path class="cls-2" d="m128.37,179.36l14.27,14.27h14.73s36.27-36.25,36.27-36.25v-14.75l-14.27-14.27-10.94,10.94,10.7,10.7-29.13,29.13-10.7-10.7-10.93,10.93Z"/>
+  </g>
+</svg>

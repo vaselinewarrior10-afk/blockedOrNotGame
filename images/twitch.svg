@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_Слой_1" data-name="Слой 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 300 300">
+  <defs>
+    <style>
+      .cls-1, .cls-2, .cls-3, .cls-4, .cls-5 {
+        stroke-width: 0px;
+      }
+
+      .cls-2 {
+        fill: url(#_Безымянный_градиент_254);
+      }
+
+      .cls-3 {
+        fill: #fff;
+      }
+
+      .cls-6 {
+        opacity: .08;
+      }
+
+      .cls-4 {
+        fill: url(#_Безымянный_градиент_15);
+      }
+
+      .cls-5 {
+        fill: #080808;
+      }
+    </style>
+    <linearGradient id="_Безымянный_градиент_254" data-name="Безымянный градиент 254" x1="0" y1="300" x2="300" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#9135bf"/>
+    </linearGradient>
+    <linearGradient id="_Безымянный_градиент_15" data-name="Безымянный градиент 15" x1="404.96" y1="-2.54" x2="404.96" y2="-202.87" gradientTransform="translate(-48.13 99.63) scale(.49 -.49)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#9246ff"/>
+      <stop offset="1" stop-color="#9246ff"/>
+    </linearGradient>
+  </defs>
+  <rect class="cls-2" width="300" height="300"/>
+  <g>
+    <rect class="cls-4" x="87.43" y="87.43" width="125.14" height="125.14" rx="18.43" ry="18.43"/>
+    <g class="cls-6">
+      <path class="cls-1" d="m183.09,151.74l-12.79,12.79h-12.79l-11.19,11.19v-11.19h-14.39v-47.96h51.16v35.17Z"/>
+      <path class="cls-1" d="m128.74,110.17l-15.99,15.99v57.55h19.19v15.99l15.98-15.99h12.79l28.78-28.77v-44.76h-60.76Zm54.35,41.56l-12.79,12.79h-12.79l-11.19,11.19v-11.19h-14.39v-47.96h51.16v35.17Z"/>
+      <path class="cls-1" d="m173.5,127.76h-6.39v19.19h6.39v-19.19Zm-17.58,0h-6.4v19.19h6.4v-19.19Z"/>
+    </g>
+    <path class="cls-3" d="m181.97,150.24l-12.79,12.79h-12.79l-11.19,11.19v-11.19h-14.39v-47.96h51.16v35.17Z"/>
+    <path class="cls-5" d="m127.61,108.67l-15.99,15.99v57.55h19.19v15.99l15.98-15.99h12.79l28.78-28.77v-44.76h-60.76Zm54.35,41.56l-12.79,12.79h-12.79l-11.19,11.19v-11.19h-14.39v-47.96h51.16v35.17Z"/>
+    <path class="cls-5" d="m172.38,126.26h-6.39v19.19h6.39v-19.19Zm-17.58,0h-6.4v19.19h6.4v-19.19Z"/>
+  </g>
+</svg>

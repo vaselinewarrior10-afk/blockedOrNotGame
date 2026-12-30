@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_Слой_1" data-name="Слой 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 300 300">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #a259ff;
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4, .cls-5, .cls-6 {
+        stroke-width: 0px;
+      }
+
+      .cls-2 {
+        fill: url(#_Безымянный_градиент_257);
+      }
+
+      .cls-3 {
+        fill: #1abcfe;
+      }
+
+      .cls-4 {
+        fill: #0acf83;
+      }
+
+      .cls-5 {
+        fill: #f24e1e;
+      }
+
+      .cls-6 {
+        fill: #ff7262;
+      }
+    </style>
+    <linearGradient id="_Безымянный_градиент_257" data-name="Безымянный градиент 257" x1="0" y1="300" x2="300" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#6aa67b"/>
+    </linearGradient>
+  </defs>
+  <rect class="cls-2" width="300" height="300"/>
+  <g>
+    <path id="path0_fill" data-name="path0 fill" class="cls-4" d="m128.69,213.94c11.77,0,21.31-9.55,21.31-21.31v-21.31h-21.31c-11.77,0-21.31,9.55-21.31,21.31s9.55,21.31,21.31,21.31Z"/>
+    <path id="path1_fill" data-name="path1 fill" class="cls-1" d="m107.37,150c0-11.77,9.55-21.31,21.31-21.31h21.31v42.63h-21.31c-11.77,0-21.31-9.55-21.31-21.31Z"/>
+    <path id="path1_fill-2" data-name="path1 fill" class="cls-5" d="m107.37,107.37c0-11.77,9.55-21.31,21.31-21.31h21.31v42.63h-21.31c-11.77,0-21.31-9.55-21.31-21.31Z"/>
+    <path id="path2_fill" data-name="path2 fill" class="cls-6" d="m150,86.06h21.31c11.77,0,21.31,9.55,21.31,21.31s-9.55,21.31-21.31,21.31h-21.31v-42.63Z"/>
+    <path id="path3_fill" data-name="path3 fill" class="cls-3" d="m192.63,150c0,11.77-9.55,21.31-21.31,21.31s-21.31-9.55-21.31-21.31,9.55-21.31,21.31-21.31,21.31,9.55,21.31,21.31Z"/>
+  </g>
+</svg>

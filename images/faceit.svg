@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_Слой_1" data-name="Слой 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 300 300">
+  <defs>
+    <style>
+      .cls-1, .cls-2 {
+        stroke-width: 0px;
+      }
+
+      .cls-2 {
+        fill: url(#_Безымянный_градиент_271);
+      }
+    </style>
+    <linearGradient id="_Безымянный_градиент_271" data-name="Безымянный градиент 271" x1="0" y1="300" x2="300" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#eece13"/>
+      <stop offset="1" stop-color="#b22000"/>
+    </linearGradient>
+  </defs>
+  <rect class="cls-2" width="300" height="300"/>
+  <path class="cls-1" d="m204.71,94.86c0-.58-.55-1.18-.55-1.18q-.53,0-1.08.6c-10.82,18.34-22.18,36.7-33,55.64h-94.17c-1.08,0-1.63,1.78-.53,2.36,38.96,16,95.77,40.26,127.16,53.88,1.08.6,2.16-.6,2.16-1.18v-110.11Z"/>
+</svg>

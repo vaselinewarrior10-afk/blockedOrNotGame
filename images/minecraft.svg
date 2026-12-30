@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_Слой_1" data-name="Слой 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 300 300">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #805539;
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4, .cls-5, .cls-6, .cls-7, .cls-8, .cls-9, .cls-10, .cls-11, .cls-12, .cls-13, .cls-14, .cls-15, .cls-16 {
+        stroke-width: 0px;
+      }
+
+      .cls-2 {
+        fill: #81563a;
+      }
+
+      .cls-3 {
+        fill: #86d562;
+      }
+
+      .cls-4 {
+        fill: #976746;
+      }
+
+      .cls-5 {
+        fill: none;
+      }
+
+      .cls-6 {
+        fill: #6cc349;
+      }
+
+      .cls-7 {
+        fill: #503120;
+      }
+
+      .cls-8 {
+        fill: #998f8b;
+      }
+
+      .cls-9 {
+        fill: #65402a;
+      }
+
+      .cls-10 {
+        fill: #52a535;
+      }
+
+      .cls-17 {
+        clip-path: url(#clippath);
+      }
+
+      .cls-11 {
+        fill: url(#_Безымянный_градиент_55);
+      }
+
+      .cls-12 {
+        fill: #66412c;
+      }
+
+      .cls-13 {
+        fill: #764d34;
+      }
+
+      .cls-14 {
+        fill: #3c8527;
+      }
+
+      .cls-15 {
+        fill: #ad7a54;
+      }
+
+      .cls-16 {
+        fill: #61b441;
+      }
+    </style>
+    <linearGradient id="_Безымянный_градиент_55" data-name="Безымянный градиент 55" x1="0" y1="300" x2="300" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#777"/>
+    </linearGradient>
+    <clipPath id="clippath">
+      <rect class="cls-5" x="86.82" y="86.82" width="126.36" height="126.36" rx="12.5" ry="12.5"/>
+    </clipPath>
+  </defs>
+  <rect class="cls-11" width="300" height="300"/>
+  <g class="cls-17">
+    <g>
+      <path class="cls-2" d="m86.82,86.82h126.36v126.36h-126.36v-126.36Z"/>
+      <path class="cls-16" d="m86.82,86.82v31.59h15.79v-15.79h15.79v15.79h31.59v15.79h15.79v-15.79h15.79v-15.79h15.79v31.59h15.79v-47.38h-126.36Z"/>
+      <path class="cls-3" d="m102.62,86.82h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-10" d="m118.41,86.82h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-6" d="m134.21,86.82h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-3" d="m150,86.82h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-6" d="m165.79,86.82h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-10" d="m181.59,86.82h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-6" d="m197.38,86.82h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-10" d="m213.18,86.82h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-10" d="m102.62,102.62h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-12" d="m118.41,102.62h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-10" d="m134.21,102.62h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-14" d="m150,102.62h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-10" d="m165.79,102.62h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-6" d="m181.59,102.62h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-12" d="m197.38,102.62h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-6" d="m213.18,102.62h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-12" d="m102.62,118.41h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-8" d="m118.41,118.41h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-12" d="m134.21,118.41h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-12" d="m150,118.41h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-6" d="m165.79,118.41h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-12" d="m181.59,118.41h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-1" d="m197.38,118.41h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-10" d="m213.18,118.41h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-4" d="m102.62,134.21h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-1" d="m118.41,134.21h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-4" d="m134.21,134.21h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-15" d="m150,134.21h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-12" d="m165.79,134.21h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-1" d="m181.59,134.21h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-4" d="m197.38,134.21h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-12" d="m213.18,134.21h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-1" d="m102.62,150h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-12" d="m118.41,150h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-12" d="m134.21,150h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-4" d="m150,150h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-1" d="m165.79,150h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-15" d="m181.59,150h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-12" d="m197.38,150h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-12" d="m213.18,150h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-15" d="m102.62,165.79h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-1" d="m118.41,165.79h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-12" d="m134.21,165.79h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-12" d="m150,165.79h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-8" d="m165.79,165.79h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-1" d="m181.59,165.79h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-4" d="m197.38,165.79h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-1" d="m213.18,165.79h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-1" d="m102.62,181.59h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-4" d="m118.41,181.59h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-12" d="m134.21,181.59h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-15" d="m150,181.59h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-4" d="m165.79,181.59h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-15" d="m181.59,181.59h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-1" d="m197.38,181.59h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-4" d="m213.18,181.59h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-12" d="m102.62,197.38h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-1" d="m118.41,197.38h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-8" d="m134.21,197.38h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-1" d="m150,197.38h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-1" d="m165.79,197.38h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-4" d="m181.59,197.38h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-12" d="m197.38,197.38h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-15" d="m213.18,197.38h-15.79v15.79h15.79v-15.79Z"/>
+      <path class="cls-7" d="m197.38,102.62h-15.79v1.09h15.79v-1.09Z"/>
+      <path class="cls-7" d="m181.59,118.41h-15.79v1.09h15.79v-1.09Z"/>
+      <path class="cls-7" d="m134.21,118.41h-15.79v1.09h15.79v-1.09Z"/>
+      <path class="cls-7" d="m150,118.41h-15.79v1.09h15.79v-1.09Z"/>
+      <path class="cls-7" d="m118.41,102.62h-15.79v1.09h15.79v-1.09Z"/>
+      <path class="cls-7" d="m102.62,118.41h-15.79v1.09h15.79v-1.09Z"/>
+      <path class="cls-9" d="m118.41,134.21h-15.79v1.09h15.79v-1.09Z"/>
+      <path class="cls-7" d="m165.79,134.21h-15.79v1.09h15.79v-1.09Z"/>
+      <path class="cls-7" d="m213.18,134.21h-15.79v1.09h15.79v-1.09Z"/>
+      <path class="cls-7" d="m197.38,150h-15.79v1.09h15.79v-1.09Z"/>
+      <path class="cls-7" d="m150,165.79h-15.79v1.09h15.79v-1.09Z"/>
+      <path class="cls-7" d="m134.21,150h-15.79v1.09h15.79v-1.09Z"/>
+      <path class="cls-9" d="m102.62,150h-15.79v1.09h15.79v-1.09Z"/>
+      <path class="cls-13" d="m165.79,181.59h-15.79v1.09h15.79v-1.09Z"/>
+      <path class="cls-7" d="m102.62,197.38h-15.79v1.09h15.79v-1.09Z"/>
+      <path class="cls-13" d="m181.59,197.38h-15.79v1.09h15.79v-1.09Z"/>
+      <path class="cls-9" d="m181.59,165.79h-15.79v1.09h15.79v-1.09Z"/>
+      <path class="cls-9" d="m197.38,181.59h-15.79v1.09h15.79v-1.09Z"/>
+    </g>
+  </g>
+</svg>

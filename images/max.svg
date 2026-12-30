@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_Слой_1" data-name="Слой 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 300 300">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#_Безымянный_градиент_43);
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4 {
+        stroke-width: 0px;
+      }
+
+      .cls-2 {
+        fill: url(#_Безымянный_градиент_10);
+      }
+
+      .cls-3 {
+        fill: #fff;
+        fill-rule: evenodd;
+      }
+
+      .cls-4 {
+        fill: url(#_Безымянный_градиент_11);
+      }
+    </style>
+    <linearGradient id="_Безымянный_градиент_43" data-name="Безымянный градиент 43" x1="0" y1="300" x2="300" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#117aca"/>
+    </linearGradient>
+    <linearGradient id="_Безымянный_градиент_11" data-name="Безымянный градиент 11" x1="93.78" y1="143.14" x2="198.75" y2="174.14" gradientTransform="translate(2.52 311.77) scale(1.02 -1.02)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4cf"/>
+      <stop offset=".66" stop-color="#53e"/>
+      <stop offset="1" stop-color="#93d"/>
+    </linearGradient>
+    <radialGradient id="_Безымянный_градиент_10" data-name="Безымянный градиент 10" cx="-104.33" cy="406.73" fx="-104.33" fy="406.73" r=".23" gradientTransform="translate(-40755.17 115690.05) rotate(51.36) scale(621.32 -256)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="blue"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect class="cls-1" width="300" height="300"/>
+  <g>
+    <path class="cls-4" d="m99.64,86.52h100.72c7.25,0,13.12,5.87,13.12,13.12v100.72c0,7.25-5.87,13.12-13.12,13.12h-100.72c-7.25,0-13.12-5.87-13.12-13.12v-100.72c0-7.25,5.87-13.12,13.12-13.12Z"/>
+    <path class="cls-2" d="m99.64,86.52h100.72c7.25,0,13.12,5.87,13.12,13.12v100.72c0,7.25-5.87,13.12-13.12,13.12h-100.72c-7.25,0-13.12-5.87-13.12-13.12v-100.72c0-7.25,5.87-13.12,13.12-13.12Z"/>
+    <path class="cls-3" d="m150.82,187.8c-4.64,0-7.73-.42-10.86-1.78-3.58-1.56-7.66-1.6-11.15.14-4.73,2.35-10.57,2.95-11.36-1.11-.05-.28-.07-.57-.07-.86-.05-4.78-1.12-8.86-2.33-13.31-1.47-5.6-3.15-11.84-3.15-20.88,0-21.59,17.72-37.83,38.71-37.83s37.47,17.04,37.47,38.03c.07,20.67-16.6,37.49-37.27,37.6m.31-56.97c-10.22-.53-18.19,6.55-19.95,17.64-1.46,9.19,1.13,20.37,3.33,20.95.26.06.63-.02,1.05-.21,2.99-1.35,6.33-1.8,9.46-.83,1.32.41,2.7.68,4.09.79,10.59.51,19.64-7.55,20.35-18.13.41-10.6-7.74-19.58-18.34-20.19v-.02Z"/>
+  </g>
+</svg>
